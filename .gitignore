@@ -1,0 +1,11 @@
+# Large upstream source trees are not vendored
+/kernel/
+/u-boot/
+
+# Build outputs
+/out/
+*.o
+*.ko
+*.img
+*.dtb
+*.log
